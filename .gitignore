@@ -1,0 +1,19 @@
+# Environment & Secrets
+.env
+.env.*
+
+# Platform CLI directories
+.vercel
+.netlify
+
+# Dependencies (not used in this vanilla project)
+node_modules/
+package-lock.json
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.log
